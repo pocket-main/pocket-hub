@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대시보드 레퍼런스</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+body{margin:0;font-family:Pretendard,sans-serif;background:#f5f7fa;color:#15181d;letter-spacing:-.02em}
+.wrap{max-width:1200px;margin:0 auto;padding:32px 20px 80px}
+h1{font-size:22px;margin:0 0 6px}h2{font-size:16px;margin:36px 0 14px}
+.sub{color:#6b7280;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+a.card{display:block;background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(0,0,0,.06),0 6px 20px rgba(0,0,0,.04);transition:.2s}
+a.card:hover{transform:translateY(-3px)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#eef1f5}
+.card .b{padding:12px 14px}
+.card .t{font-weight:700;font-size:14px}
+.card .n{font-size:12.5px;color:#4b5563;margin-top:5px;line-height:1.5}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:5px;background:#e9f0ff;color:#0955f9;margin-right:4px}
+</style></head><body><div class="wrap">
+<h1>마케팅 대시보드 레퍼런스 · 심플 위주</h1>
+<div class="sub">클릭 = 원본 열기 · 썸네일은 각 사이트에서 직접 불러옴</div>
+<div id="out"></div>
+</div>
+<script>
+const T = (prof,wb,sheet)=>({url:`https://public.tableau.com/app/profile/${prof}/viz/${wb}/${sheet}`,img:`https://public.tableau.com/static/images/${wb.slice(0,2)}/${wb}/${sheet}/4_3.png`});
+const SECTIONS = [
+ ['① 추천 · 가장 심플 (Tableau Public)',[
+  {t:'Minimalist Dashboard',n:'<span class="tag">차용</span>연회색 바탕 + 흰 소프트 카드 4장, 카드마다 숫자 1개 + 작은 스파크라인. 숫자 하나에 그림 하나.',...T('eduardo.antonio.santiago.santiago','MinimalistDashboard','MinimalistDashboard')},
+  {t:'Minimalistic CEO Dashboard',n:'<span class="tag">차용</span>흰 바탕, 포인트색 1개(블루)만, 나머지 회색. 강조할 선만 색칠.',...T('vishesh.sharma6550','MinimalisticCEODashboard','SalesDashboard')},
+  {t:'Superstore · Minimalist',n:'<span class="tag">차용</span>상단 큰 숫자 3개 → 아래 그림 1개. 정보 위계가 가장 단순.',...T('aliciagamezbelmonte','SuperstoreSalesDashboardMinimalistVersion','Superstore2021')},
+  {t:'Web Analytics | Marketing',n:'<span class="tag">차용</span>KPI 타일 줄 + 채널 막대. 마케팅 지표 배치 참고용(색은 절제).',...T('aurora.malinauskaite','WebAnalyticsMarketingDashboard','Overview')},
+ ]],
+ ['② Tableau Public · 마케팅 인기작 (참고, 다소 복잡)',[
+  {t:'Marketing Dashboard #VOTD',...T('jonathan.akpogbo.chris','MarketingDashboard_17406153684770','CampaignPerformanceActivityType')},
+  {t:'Paid Marketing Dashboard',...T('wansikmyung','PaidMarketingDashboard_16344869600050','Dash_')},
+  {t:'Web Analytics | Marketing',...T('aurora.malinauskaite','WebAnalyticsMarketingDashboard','Overview')},
+  {t:'Marketing Dashboard Re-Design',...T('adrian.zinovei','MarketingDashboardReDone','HOME')},
+  {t:'Marketing Dashboards (Lovelytics)',...T('lovelytics','MarketingDashboards_15755570146750','MarketingDetails')},
+  {t:'Social Media Key Metrics',...T('akilapa.idris5302','SocialMedia_17452517997350','KeyMetrics')},
+  {t:'Email Marketing Dashboard',...T('sruthi.malla3448','EmailMarketingDashboard_15948581755350','EmailMarketingDashboard')},
+  {t:'Google Analytics Marketing',...T('lovelytics','GoogleAnalyticsMarketingDashboard_16281050069760','GoogleAnalytics')},
+ ]],
+ ['③ Tableau Public · 미니멀 기타',[
+  {t:'Minimalist Dashboard (Syed)',n:'다크 사이드바 + 흰 카드. 다크/라이트 혼합 예시.',...T('syed.taha.ahmed','Dash_16964316989680','Dashboard')},
+  {t:'Minimalistic Dashboard with KPI',...T('george.romanov','MinimalisticDashboardwithKPI','Dashboard1')},
+  {t:'Minimalist Sales Performance',...T('vinod.joshi','minimalistsalesperformancedashboard','Dashboard1')},
+  {t:'Minimalist Executive Dashboard',...T('haardiksharma','AMinimalisticExecutiveDashboard','MinimalistExecutiveDashboard')},
+ ]],
+];
+const PRODUCTS = [
+ ['Plausible Analytics (라이브 데모)','https://plausible.io/plausible.io','한 페이지 분석의 정석. 흰 바탕, 상단 숫자 줄 + 그래프 1개 + 채널/소스 막대 목록. 막대가 곧 표.'],
+ ['Stripe 대시보드','https://stripe.com/payments/features#dashboard','큰 숫자 하나 + 얇은 라인차트. 초록=정상, 빨강=실패만. 색을 상태에만 씀.'],
+ ['Vercel','https://vercel.com/dashboard','거의 무채색. 상태 점(초록/노랑/빨강)만 컬러 → 우리 신호등 배지와 같은 원리.'],
+ ['Linear','https://linear.app','얇은 보더로만 구분, 한 화면에 한 단계 정보. 목록 → 클릭 → 상세 흐름.'],
+ ['GitHub Status','https://www.githubstatus.com','이름 … 상태 + 아래 90일 막대. 메인 밴드 구조의 원형.'],
+ ['Databox 템플릿','https://databox.com/dashboard-examples/marketing','마케팅 KPI 카드형 템플릿 모음. 카드 1장 = 지표 1개 원칙.'],
+ ['Looker Studio 갤러리','https://lookerstudio.google.com/gallery','구글 공식 템플릿. 광고 채널별 리포트 레이아웃 참고.'],
+];
+
+document.getElementById('out').innerHTML = SECTIONS.map(([h,items])=>`<h2>${h}</h2><div class="grid">${items.map(x=>`<a class="card" href="${x.url}" target="_blank" rel="noopener"><img loading="lazy" src="${x.img}" alt=""><div class="b"><div class="t">${x.t}</div>${x.n?`<div class="n">${x.n}</div>`:''}</div></a>`).join('')}</div>`).join('')
+ + `<h2>④ 제품 대시보드 · 심플 디자인 기준 (링크)</h2><div class="grid">${PRODUCTS.map(([t,u,n])=>`<a class="card" href="${u}" target="_blank" rel="noopener"><div class="b"><div class="t">${t}</div><div class="n">${n}</div></div></a>`).join('')}</div>`;
+</script></body></html>
